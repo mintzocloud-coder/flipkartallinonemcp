@@ -90,6 +90,16 @@ npm run build       # compile to dist/
 npm run ci          # typecheck + test + build
 ```
 
+## Agent Skills
+
+This repo ships [Agent Skills](https://modelcontextprotocol.io/docs/develop/build-with-skills) (`skills/*/SKILL.md`) — workflow knowledge that teaches AI agents *when and how* to use these MCP tools:
+
+| Skill | Purpose |
+|---|---|
+| `flipkart-seller-ops` | Seller operations on Flipkart: listings, prices, inventory, orders/shipments, returns, reports, fulfillment. Read → analyze → recommend → approve → execute. Documents the known API gaps (ads/financials, webhooks, OTC). |
+
+Skills follow the open Agent Skills format (YAML frontmatter `name` + `description`, kebab-case names matching directory names). `tests/skills.test.ts` validates the format on every run.
+
 ## Honest gaps
 
 - The OTC shipment API is marked "available soon" by Flipkart — not implemented.
